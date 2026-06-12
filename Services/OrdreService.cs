@@ -49,7 +49,7 @@ namespace Services
 
                 if (Math.Abs(originalSum - calculatedSum) > 0.01)
                 {
-                    _logger.LogWarning("Order sum mismatcדh! Received: {originalSum}, Calculated: {calculatedSum}", originalSum, calculatedSum);
+                    _logger.LogWarning("Order sum mismatch! Received: {originalSum}, Calculated: {calculatedSum}", originalSum, calculatedSum);
                 }
 
                 order.OrderSum = calculatedSum;
